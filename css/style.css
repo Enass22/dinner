@@ -1,0 +1,153 @@
+body {
+    background-color: #FFFBEA;
+}
+
+.icon i {
+
+    background-color: orangered;
+}
+
+.navbar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+.teest i {
+    transition: all 0.3s;
+}
+
+.teest i:hover {
+    color: orangered !important;
+}
+
+.photo {
+    position: relative;
+}
+
+.photo .one p {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 5px 8px;
+    font-size: 14px;
+}
+
+.photo .two {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 0px 40px;
+
+}
+
+.photo .two span {
+    font-size: 12px;
+}
+
+.photo-text .one {
+    background-color: #DBFCE7;
+}
+
+.photo-text .two {
+    background-color: #DBEAFE;
+}
+
+.massege-text {
+    font-size: 12px;
+}
+
+.nav-taps {
+    border-bottom: none;
+}
+
+.nav-tabs .nav-link.active {
+    border: none;
+    color: orangered;
+    /* لون التب المفتوح */
+    background: transparent;
+    border-bottom: 2px solid orangered;
+}
+
+.nav-tabs .nav-link:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+
+.nav-tabs .nav-link {
+    color: #666;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-hover {
+    background-color: orangered;
+    color: white;
+    transition: all 0.3s;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+}
+
+.btn-hover:hover {
+    transform: scale(1.08);
+
+}
+
+.no-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.num {
+    background-color: orangered;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.number {
+    background-color: orangered;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.nutrition {
+    background-color: #F9FAFB;
+    padding: 10px 0px;
+    border-radius: 10px;
+
+}
+
+.nutrition i {
+    width: 40px;
+    height: 40px;
+    border-radius: 15px;
+    background-color: #FFEDD4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
